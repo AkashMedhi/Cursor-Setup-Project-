@@ -14,14 +14,21 @@ Basic setup project demonstrating Cursor, extensions, and GitHub workflow.
 7. Added project details and documentation
 8. Committed and pushed the file to GitHub
 ## Issues Faced & Solutions
+
 ### Issue 1: Extensions did not prompt login
+
 **What happened:** After installing Claude Code and Codex, no login or setup prompt appeared.
+
 **What I did:** Tried accessing via command palette and editor, but no prompt appeared.  
+
 **Solution:** Continued the setup and documented the issue, since installation was completed successfully.
 ---
 ### Issue 2: Confusion with Git/terminal commands
+
 **What happened:** Initial difficulty understanding how to commit and push changes.
+
 **What I did:** Explored simpler methods and understood the GitHub workflow.
+
 **Solution:** Used GitHub interface / basic commands to successfully commit and push the README file.
 ---
 ## Learnings
